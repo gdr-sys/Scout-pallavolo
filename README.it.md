@@ -190,8 +190,7 @@ Scout-pallavolo/
 
 ## 📜 Licenza
 
-Questo software è distribuito per scopi tecnici e sportivi.  
-Progetto e idea di **Noemi Marcolini**.
+© 2026 Noemi Marcolini. Tutti i diritti riservati. L'app pubblicata si usa gratis; per copiare, modificare, ripubblicare o riusare il codice serve il permesso scritto dell'autrice. Testo completo in [LICENSE](LICENSE).
 
 ---
 
